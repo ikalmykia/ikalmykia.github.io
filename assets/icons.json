@@ -1,5 +1,6 @@
 {
   "network": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"17\" y=\"5\" width=\"14\" height=\"12\" rx=\"3\"/><rect x=\"4\" y=\"31\" width=\"14\" height=\"12\" rx=\"3\"/><rect x=\"30\" y=\"31\" width=\"14\" height=\"12\" rx=\"3\"/><path d=\"M24 17v8M11 31v-6h26v6\"/></svg>",
   "guitar": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M31 19 42 8l-3-3-3 3-2-2-3 3 2 2-9 10c-4-3-7-2-9 1-1 2-2 2-5 3-5 2-7 8-3 13s11 5 15 1c3-3 2-6 5-7 4-2 5-6 4-10z\"/><circle cx=\"19\" cy=\"31\" r=\"3\"/><path d=\"m12 35 4 4\"/></svg>",
-  "other": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"8\"/><path d=\"M15 24h18M24 15v18\"/></svg>"
+  "other": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"8\"/><path d=\"M15 24h18M24 15v18\"/></svg>",
+  "download": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 7v24m-10-10 10 10 10-10M8 32v9h32v-9\"/></svg>"
 }

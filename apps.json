@@ -53,5 +53,32 @@
     "url_en": "https://ikalmykia.github.io/guitar-atlas/en/",
     "repository": "https://github.com/ikalmykia/guitar-atlas",
     "icon": "guitar"
+  },
+  {
+    "id": "yt-dlp-atlas",
+    "name": {
+      "ru": "YT-DLP Atlas",
+      "en": "YT-DLP Atlas"
+    },
+    "category": "media",
+    "description": {
+      "ru": "Мастер установки yt-dlp, FFmpeg и Deno для Windows. Готовые профили, генератор конфигураций и установочного ZIP.",
+      "en": "Set up yt-dlp, FFmpeg and Deno on Windows. Ready-made profiles, configuration generator and installation ZIP."
+    },
+    "features": {
+      "ru": [
+        "12 профилей",
+        "Установка",
+        "Автомобильный режим"
+      ],
+      "en": [
+        "12 profiles",
+        "Setup",
+        "Car video"
+      ]
+    },
+    "url": "https://ikalmykia.github.io/yt-dlp-atlas/",
+    "repository": "https://github.com/ikalmykia/yt-dlp-atlas",
+    "icon": "download"
   }
 ]

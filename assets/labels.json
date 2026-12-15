@@ -15,7 +15,8 @@
     "theme": "Тема",
     "auto": "Системная",
     "light": "Светлая",
-    "dark": "Тёмная"
+    "dark": "Тёмная",
+    "media": "Видео и аудио"
   },
   "en": {
     "title": "Application directory",
@@ -33,6 +34,7 @@
     "theme": "Theme",
     "auto": "System",
     "light": "Light",
-    "dark": "Dark"
+    "dark": "Dark",
+    "media": "Video and audio"
   }
 }
