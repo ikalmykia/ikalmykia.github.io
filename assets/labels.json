@@ -1,0 +1,38 @@
+{
+  "ru": {
+    "title": "Каталог приложений",
+    "desc": "Бесплатные интерактивные инструменты и справочники. Выберите приложение и начните работу прямо в браузере.",
+    "search": "Найти приложение…",
+    "all": "Все категории",
+    "network": "Сетевые инструменты",
+    "music": "Музыка и обучение",
+    "other": "Другие инструменты",
+    "open": "Открыть приложение",
+    "code": "Исходный код",
+    "empty": "Ничего не найдено. Попробуйте другой запрос.",
+    "footer": "Открытые проекты · Без регистрации",
+    "count": "Приложений",
+    "theme": "Тема",
+    "auto": "Системная",
+    "light": "Светлая",
+    "dark": "Тёмная"
+  },
+  "en": {
+    "title": "Application directory",
+    "desc": "Free interactive tools and reference guides. Choose an application and get started in your browser.",
+    "search": "Find an application…",
+    "all": "All categories",
+    "network": "Network tools",
+    "music": "Music and learning",
+    "other": "Other tools",
+    "open": "Open application",
+    "code": "Source code",
+    "empty": "No apps found. Try a different search.",
+    "footer": "Open-source projects · No account required",
+    "count": "Applications",
+    "theme": "Theme",
+    "auto": "System",
+    "light": "Light",
+    "dark": "Dark"
+  }
+}

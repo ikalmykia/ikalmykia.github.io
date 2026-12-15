@@ -1,0 +1,35 @@
+name: Publish app directory
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py
+      - run: node --check assets/app.js
+      - uses: actions/configure-pages@v5
+      - run: |
+          mkdir -p _site/en _site/assets
+          cp index.html robots.txt sitemap.xml favicon.svg _site/
+          cp en/index.html _site/en/
+          cp assets/styles.css assets/app.js _site/assets/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

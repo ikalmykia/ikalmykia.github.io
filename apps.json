@@ -1,0 +1,57 @@
+[
+  {
+    "id": "wireguard-atlas",
+    "name": {
+      "ru": "WireGuard Atlas",
+      "en": "WireGuard Atlas"
+    },
+    "category": "network",
+    "description": {
+      "ru": "Конструктор AllowedIPs, редактор и анализатор конфигураций WireGuard. Выбор сервисов, актуальные IP, перенос и безопасная оптимизация маршрутов.",
+      "en": "Build AllowedIPs, edit and analyze WireGuard configurations. Select services, update IP ranges, transfer routes and optimize coverage."
+    },
+    "features": {
+      "ru": [
+        "Каталог IP",
+        "Анализатор",
+        "Локальная обработка"
+      ],
+      "en": [
+        "IP catalog",
+        "Analyzer",
+        "Local processing"
+      ]
+    },
+    "url": "https://ikalmykia.github.io/wireguard-atlas/",
+    "repository": "https://github.com/ikalmykia/wireguard-atlas",
+    "icon": "network"
+  },
+  {
+    "id": "guitar-atlas",
+    "name": {
+      "ru": "Гитарный атлас",
+      "en": "Guitar Atlas"
+    },
+    "category": "music",
+    "description": {
+      "ru": "Интерактивная музыкальная шпаргалка для гитариста: аккорды, гаммы, квинтовый круг, интервалы, гармония и тренажёры.",
+      "en": "An interactive music theory companion for guitarists: chords, scales, circle of fifths, intervals, harmony and ear training."
+    },
+    "features": {
+      "ru": [
+        "Аккорды",
+        "Музыкальная теория",
+        "Тренажёры"
+      ],
+      "en": [
+        "Chords",
+        "Music theory",
+        "Training"
+      ]
+    },
+    "url": "https://ikalmykia.github.io/guitar-atlas/",
+    "url_en": "https://ikalmykia.github.io/guitar-atlas/en/",
+    "repository": "https://github.com/ikalmykia/guitar-atlas",
+    "icon": "guitar"
+  }
+]
